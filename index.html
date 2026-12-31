@@ -1,99 +1,55 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PSD WORLD | Digital Design Resources</title>
-<meta name="description" content="Discover premium PSD templates, flex designs, PNGs, backgrounds and creative resources.">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PSD WORLD | Premium Design Resources</title>
 <style>
-:root{--navy:#081a33;--navy2:#102b50;--blue:#1e5aa8;--ink:#14243a;--muted:#68788d;--bg:#f4f7fb;--white:#fff;--line:#e4eaf2}
-*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink)}
-header{background:var(--navy);color:white;position:sticky;top:0;z-index:5;box-shadow:0 4px 18px #07152b22}
-.top{max-width:1180px;margin:auto;padding:17px 22px;display:flex;align-items:center;gap:26px;justify-content:space-between}
-.brand{font-size:25px;font-weight:900;letter-spacing:1.5px;white-space:nowrap}.brand span{color:#7db7ff}
-nav{display:flex;gap:20px;align-items:center}nav a{color:#e8f1ff;text-decoration:none;font-size:14px}
-.hero{background:linear-gradient(120deg,#081a33,#123d70);color:white;padding:66px 22px 58px}
-.hero-inner{max-width:1180px;margin:auto}.eyebrow{color:#9bcaff;font-size:12px;font-weight:bold;letter-spacing:2px;text-transform:uppercase}
-h1{font-size:clamp(34px,5vw,54px);line-height:1.08;margin:13px 0;max-width:700px}
-.hero p{color:#d5e5fa;font-size:17px;max-width:620px;line-height:1.6}
-.searchrow{display:flex;gap:10px;max-width:650px;margin-top:25px}
-.searchrow input{flex:1;min-width:0;padding:15px 17px;border:0;border-radius:8px;font-size:15px}
-.searchrow button,.btn{border:0;border-radius:8px;background:#fff;color:var(--navy);font-weight:bold;padding:14px 20px;cursor:pointer;text-decoration:none;display:inline-block}
-.wrap{max-width:1180px;margin:34px auto;padding:0 22px}
-.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:18px}
-h2{font-size:25px;margin:0;color:var(--navy)}.sub{color:var(--muted);font-size:14px;margin-top:7px}
-.categories{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 30px}
-.chip{border:1px solid var(--line);background:white;padding:10px 15px;border-radius:30px;cursor:pointer;color:#29415e}
-.chip.active,.chip:hover{background:var(--navy2);color:white;border-color:var(--navy2)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{background:white;border:1px solid var(--line);border-radius:13px;overflow:hidden;box-shadow:0 5px 20px #0b234008}
-.preview{height:175px;background:linear-gradient(135deg,#dce8f7,#a9c5e7);display:flex;align-items:center;justify-content:center;color:#234b7c;font-size:27px;font-weight:900;letter-spacing:1px}
-.preview.alt{background:linear-gradient(135deg,#e9edf4,#c5d1e2)}.preview.gold{background:linear-gradient(135deg,#d9e4f1,#8eaaca)}
-.cardbody{padding:16px}.tag{font-size:11px;color:#1e5aa8;font-weight:bold;text-transform:uppercase;letter-spacing:1px}
-.card h3{font-size:17px;margin:8px 0}.card p{font-size:13px;color:var(--muted);line-height:1.5;margin:0 0 14px}
-.cardfoot{display:flex;justify-content:space-between;align-items:center}.price{font-weight:800;color:var(--navy)}.download{background:var(--blue);color:white;padding:9px 13px;border-radius:7px;text-decoration:none;font-size:13px;font-weight:bold}
-.notice{background:#eaf2fc;border:1px solid #cfe0f5;color:#25466d;border-radius:10px;padding:15px 17px;margin:26px 0;font-size:14px;line-height:1.5}
-footer{margin-top:55px;background:var(--navy);color:#d5e5fa;padding:30px 22px;text-align:center;font-size:13px}
-.empty{display:none;padding:30px;background:white;border-radius:10px;color:var(--muted);text-align:center}
-@media(max-width:760px){nav{display:none}.grid{grid-template-columns:repeat(2,1fr)}.hero{padding:48px 18px}.wrap{padding:0 16px}}
-@media(max-width:500px){.grid{grid-template-columns:1fr}.searchrow{flex-direction:column}.searchrow button{width:100%}.brand{font-size:21px}}
+:root{--navy:#071a33;--navy2:#102e55;--blue:#2367b4;--pale:#eef4fb;--ink:#12243a;--muted:#6b7c91;--line:#e0e8f1}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f5f8fc;color:var(--ink)}
+header{background:#06162c;color:white;position:sticky;top:0;z-index:10;box-shadow:0 4px 18px #06162c25}
+.nav{max-width:1200px;margin:auto;padding:17px 22px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.logo{font-size:25px;font-weight:900;letter-spacing:1.4px}.logo b{color:#80baff}
+nav{display:flex;gap:23px}nav a{color:#eaf3ff;text-decoration:none;font-size:14px}
+.hero{background:linear-gradient(115deg,#071a33 0%,#103b70 62%,#1d5b9b 100%);color:white;padding:48px 22px 52px}
+.hero-inner{max-width:1200px;margin:auto;display:grid;grid-template-columns:1.1fr .9fr;gap:38px;align-items:center}
+.kicker{font-size:12px;letter-spacing:2px;color:#a9d2ff;font-weight:bold}.hero h1{font-size:clamp(35px,5vw,57px);line-height:1.05;margin:13px 0}.hero p{color:#d5e7fb;line-height:1.65;font-size:16px;max-width:590px}
+.search{display:flex;gap:9px;max-width:610px;margin-top:23px}.search input{flex:1;min-width:0;padding:15px;border:0;border-radius:8px;font-size:15px}.search button{border:0;border-radius:8px;padding:0 20px;background:#fff;color:#09264a;font-weight:bold;cursor:pointer}
+.feature{background:linear-gradient(145deg,#d9e9fb,#8eb5df);border:1px solid #ffffff66;border-radius:16px;min-height:245px;padding:25px;display:flex;flex-direction:column;justify-content:space-between;color:#0a2c54;box-shadow:0 20px 50px #00152c44}
+.feature small{font-weight:bold;letter-spacing:2px}.feature strong{font-size:32px;line-height:1.1;max-width:350px}.feature span{font-size:13px}
+.container{max-width:1200px;margin:34px auto;padding:0 22px}.section-title{display:flex;align-items:end;justify-content:space-between;margin:0 0 17px}.section-title h2{font-size:25px;margin:0;color:var(--navy)}.section-title p{margin:7px 0 0;color:var(--muted);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin:18px 0 30px}.chip{border:1px solid var(--line);background:white;border-radius:30px;padding:10px 15px;color:#29435f;cursor:pointer}.chip.active,.chip:hover{background:var(--navy2);color:white;border-color:var(--navy2)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:white;border:1px solid var(--line);border-radius:13px;overflow:hidden;box-shadow:0 7px 22px #09264a0b;transition:.2s}.card:hover{transform:translateY(-3px);box-shadow:0 12px 28px #09264a18}
+.thumb{height:190px;display:flex;align-items:center;justify-content:center;text-align:center;padding:15px;color:#173f6b;font-size:25px;font-weight:900;letter-spacing:1px;background:linear-gradient(135deg,#dceafa,#9dbddd)}
+.thumb.t2{background:linear-gradient(135deg,#e8edf5,#b8c9df)}.thumb.t3{background:linear-gradient(135deg,#d6e7f7,#83a9d0)}.thumb.t4{background:linear-gradient(135deg,#e4edf8,#b4cde8)}.thumb.t5{background:linear-gradient(135deg,#e6eff8,#a7c2df)}.thumb.t6{background:linear-gradient(135deg,#dce9f7,#9eb8d5)}
+.body{padding:16px}.tag{font-size:11px;color:#2166ad;letter-spacing:1px;font-weight:bold;text-transform:uppercase}.body h3{font-size:17px;margin:8px 0}.body p{font-size:13px;color:var(--muted);line-height:1.5;margin:0 0 15px}.foot{display:flex;align-items:center;justify-content:space-between}.price{font-weight:900;color:var(--navy)}.btn{background:var(--blue);color:white;text-decoration:none;border-radius:7px;padding:10px 14px;font-size:13px;font-weight:bold}
+.notice{margin-top:26px;padding:15px 17px;background:#eaf3fd;border:1px solid #cfe1f5;border-radius:10px;color:#2a4c70;font-size:13px;line-height:1.5}
+.empty{display:none;padding:30px;background:white;text-align:center;border-radius:10px;color:var(--muted)}
+footer{margin-top:50px;background:#06162c;color:#d7e7f9;text-align:center;padding:30px 20px;font-size:13px}
+@media(max-width:800px){.hero-inner{grid-template-columns:1fr}.feature{min-height:190px}.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){nav{display:none}.grid{grid-template-columns:1fr}.search{flex-direction:column}.search button{padding:14px}.container{padding:0 16px}.hero{padding:40px 16px}}
 </style>
 </head>
 <body>
-<header><div class="top">
-  <div class="brand">PSD <span>WORLD</span></div>
-  <nav><a href="#home">Home</a><a href="#products">Designs</a><a href="#categories">Categories</a><a href="#contact">Contact</a></nav>
-</div></header>
-<section class="hero" id="home"><div class="hero-inner">
-  <div class="eyebrow">Your creative resource hub</div>
-  <h1>Bring your creative ideas to life.</h1>
-  <p>Explore PSD templates, flex designs, PNG collections, backgrounds and other useful resources for your next creative project.</p>
-  <div class="searchrow"><input id="search" type="search" placeholder="Search PSD, PNG, wedding, birthday..."><button onclick="filterProducts()">Search</button></div>
+<header><div class="nav"><div class="logo">PSD <b>WORLD</b></div><nav><a href="#home">Home</a><a href="#designs">Designs</a><a href="#categories">Categories</a><a href="#contact">Contact</a></nav></div></header>
+<section class="hero" id="home"><div class="hero-inner"><div><div class="kicker">YOUR CREATIVE RESOURCE HUB</div><h1>Design better.<br>Create faster.</h1><p>Discover premium PSD templates, flex designs, wedding layouts, PNG collections and creative backgrounds — all in one place.</p><div class="search"><input id="q" placeholder="Search PSD, PNG, wedding, birthday..."><button onclick="applyFilter()">Search</button></div></div><div class="feature"><small>FEATURED COLLECTION</small><strong>Premium designs for every occasion</strong><span>PSD Templates · Flex Designs · Creative Assets</span></div></div></section>
+<main class="container">
+<section id="categories"><div class="section-title"><div><h2>Browse Categories</h2><p>Explore resources by design type</p></div></div><div class="chips">
+<button class="chip active" data-cat="All">All Designs</button><button class="chip" data-cat="Birthday Flex">Birthday Flex</button><button class="chip" data-cat="Political Flex">Political Flex</button><button class="chip" data-cat="Wedding">Wedding</button><button class="chip" data-cat="Album">Album</button><button class="chip" data-cat="PNG">PNG</button><button class="chip" data-cat="Background">Background</button><button class="chip" data-cat="Free">Free Downloads</button>
 </div></section>
-<main class="wrap">
-  <div class="sectionhead" id="categories"><div><h2>Browse Categories</h2><div class="sub">Find the resources you need</div></div></div>
-  <div class="categories">
-    <button class="chip active" data-cat="All">All Designs</button>
-    <button class="chip" data-cat="Birthday Flex">Birthday Flex</button>
-    <button class="chip" data-cat="Political Flex">Political Flex</button>
-    <button class="chip" data-cat="Wedding">Wedding</button>
-    <button class="chip" data-cat="Album">Album</button>
-    <button class="chip" data-cat="PNG">PNG</button>
-    <button class="chip" data-cat="Background">Background</button>
-    <button class="chip" data-cat="Free">Free Downloads</button>
-  </div>
-  <div class="sectionhead" id="products"><div><h2>Latest Resources</h2><div class="sub">Sample listings — replace these with your own products</div></div></div>
-  <div class="grid" id="grid">
-    <article class="card" data-cat="Birthday Flex" data-search="birthday flex psd celebration">
-      <div class="preview">BIRTHDAY PSD</div><div class="cardbody"><div class="tag">Birthday Flex</div><h3>Birthday Flex Design Template</h3><p>Editable PSD template for flex printing. Add your own preview and file.</p><div class="cardfoot"><span class="price">₹99</span><a class="download" href="#contact">View Details</a></div></div>
-    </article>
-    <article class="card" data-cat="Political Flex" data-search="political flex poster psd">
-      <div class="preview alt">FLEX DESIGN</div><div class="cardbody"><div class="tag">Political Flex</div><h3>Political Flex PSD Collection</h3><p>Layered design resource. Upload only files you own or are licensed to sell.</p><div class="cardfoot"><span class="price">₹149</span><a class="download" href="#contact">View Details</a></div></div>
-    </article>
-    <article class="card" data-cat="Wedding" data-search="wedding invitation psd">
-      <div class="preview gold">WEDDING</div><div class="cardbody"><div class="tag">Wedding</div><h3>Wedding Invitation Template</h3><p>Customizable invitation design resource for creative projects.</p><div class="cardfoot"><span class="price">₹79</span><a class="download" href="#contact">View Details</a></div></div>
-    </article>
-    <article class="card" data-cat="Album" data-search="album design wedding">
-      <div class="preview alt">ALBUM ART</div><div class="cardbody"><div class="tag">Album</div><h3>Wedding Album Design Set</h3><p>Album layout resource. Replace this sample with your real product details.</p><div class="cardfoot"><span class="price">₹199</span><a class="download" href="#contact">View Details</a></div></div>
-    </article>
-    <article class="card" data-cat="PNG" data-search="transparent png elements">
-      <div class="preview">PNG PACK</div><div class="cardbody"><div class="tag">PNG</div><h3>Creative PNG Elements Pack</h3><p>Transparent PNG assets for design and composition work.</p><div class="cardfoot"><span class="price">₹49</span><a class="download" href="#contact">View Details</a></div></div>
-    </article>
-    <article class="card" data-cat="Free" data-search="free background download">
-      <div class="preview gold">FREE ASSET</div><div class="cardbody"><div class="tag">Free</div><h3>Free Background Collection</h3><p>A sample free resource listing. Add a real download link before publishing.</p><div class="cardfoot"><span class="price">FREE</span><a class="download" href="#contact">View Details</a></div></div>
-    </article>
-  </div>
-  <div class="empty" id="empty">No matching resources found. Try another search.</div>
-  <div class="notice"><strong>Website setup note:</strong> These are demonstration product cards. Before publishing, replace sample titles, prices and previews, and add your own authorized download files. This starter site does not process payments or protect paid downloads yet.</div>
-</main>
-<footer id="contact">© <span id="year"></span> PSD WORLD · Digital Design Resources<br><br>Contact: Add your business email or WhatsApp number here</footer>
+<section id="designs"><div class="section-title"><div><h2>Latest Designs</h2><p>Fresh resources for your next creative project</p></div></div>
+<div class="grid" id="grid">
+<article class="card" data-cat="Birthday Flex" data-search="birthday flex psd celebration"><div class="thumb">BIRTHDAY<br>FLEX PSD</div><div class="body"><div class="tag">Birthday Flex</div><h3>Birthday Flex Design Template</h3><p>Editable PSD template for flex printing. Add your product preview and file details.</p><div class="foot"><span class="price">₹99</span><a class="btn" href="#contact">View Details</a></div></div></article>
+<article class="card" data-cat="Political Flex" data-search="political flex poster psd"><div class="thumb t2">POLITICAL<br>FLEX DESIGN</div><div class="body"><div class="tag">Political Flex</div><h3>Political Flex PSD Collection</h3><p>Layered design resource for print creatives. Upload only content you can legally sell.</p><div class="foot"><span class="price">₹149</span><a class="btn" href="#contact">View Details</a></div></div></article>
+<article class="card" data-cat="Wedding" data-search="wedding invitation psd"><div class="thumb t3">WEDDING<br>COLLECTION</div><div class="body"><div class="tag">Wedding</div><h3>Wedding Invitation Template</h3><p>Customizable invitation design resource for special occasions.</p><div class="foot"><span class="price">₹79</span><a class="btn" href="#contact">View Details</a></div></div></article>
+<article class="card" data-cat="Album" data-search="album design wedding"><div class="thumb t4">ALBUM<br>DESIGN</div><div class="body"><div class="tag">Album</div><h3>Wedding Album Design Set</h3><p>Album layout resource. Replace this sample with your real product details.</p><div class="foot"><span class="price">₹199</span><a class="btn" href="#contact">View Details</a></div></div></article>
+<article class="card" data-cat="PNG" data-search="transparent png elements"><div class="thumb t5">PNG<br>ELEMENTS</div><div class="body"><div class="tag">PNG</div><h3>Creative PNG Elements Pack</h3><p>Transparent PNG assets for design and composition work.</p><div class="foot"><span class="price">₹49</span><a class="btn" href="#contact">View Details</a></div></div></article>
+<article class="card" data-cat="Free" data-search="free background download"><div class="thumb t6">FREE<br>ASSETS</div><div class="body"><div class="tag">Free Download</div><h3>Free Background Collection</h3><p>A sample free resource listing. Add your actual file link before publishing.</p><div class="foot"><span class="price">FREE</span><a class="btn" href="#contact">View Details</a></div></div></article>
+</div><div class="empty" id="empty">No matching resources found. Try another search.</div></section>
+<div class="notice"><b>Admin note:</b> These are sample product cards. Replace the sample content with your own previews, descriptions, prices and authorized download files. This static GitHub Pages version does not yet include checkout, secure paid downloads or an admin upload panel.</div>
+</main><footer id="contact">© <span id="year"></span> PSD WORLD · Premium Digital Design Resources<br><br>Contact: Add your business email or WhatsApp number here</footer>
 <script>
-const chips=[...document.querySelectorAll('.chip')];let active='All';
-function filterProducts(){const q=document.getElementById('search').value.toLowerCase().trim();let shown=0;
-document.querySelectorAll('.card').forEach(c=>{const okCat=active==='All'||c.dataset.cat===active;const okText=(c.innerText+' '+c.dataset.search).toLowerCase().includes(q);c.style.display=okCat&&okText?'':'none';if(okCat&&okText)shown++;});
-document.getElementById('empty').style.display=shown?'none':'block';}
-chips.forEach(b=>b.addEventListener('click',()=>{chips.forEach(x=>x.classList.remove('active'));b.classList.add('active');active=b.dataset.cat;filterProducts();}));
-document.getElementById('search').addEventListener('input',filterProducts);
-document.getElementById('year').textContent=new Date().getFullYear();
-</script>
-</body></html>
+let selected='All';const cards=[...document.querySelectorAll('.card')];
+function applyFilter(){const q=document.getElementById('q').value.toLowerCase().trim();let count=0;cards.forEach(c=>{const ok=(selected==='All'||c.dataset.cat===selected)&&((c.innerText+' '+c.dataset.search).toLowerCase().includes(q));c.style.display=ok?'':'none';if(ok)count++});document.getElementById('empty').style.display=count?'none':'block'}
+document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));b.classList.add('active');selected=b.dataset.cat;applyFilter()}));
+document.getElementById('q').addEventListener('input',applyFilter);document.getElementById('year').textContent=new Date().getFullYear();
+</script></body></html>
